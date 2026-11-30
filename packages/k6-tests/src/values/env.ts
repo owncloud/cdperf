@@ -52,6 +52,9 @@ export const envValues = () => {
         },
         get total() {
           return parseInt(ENV('SEED_GROUPS_TOTAL', '1'), 10)
+        },
+        get members() {
+          return parseInt(ENV('SEED_GROUPS_MEMBERS', '0'), 10)
         }
       },
       calendar: {
