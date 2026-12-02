@@ -124,6 +124,15 @@ specifies how many groups should be created or deleted
 
 <!--- -->
 
+## ENV `SEED_GROUPS_MEMBERS`
+
+specifies how many of the seeded users join the first created group. `0` means all seeded users. Only the first created group gets members.
+
+* default value: `0`
+* `export SEED_GROUPS_MEMBERS=50`
+
+<!--- -->
+
 ## ENV `DATA_CALENDAR_ROOT`
 
 specifies the root of the calendar tree structure. Will be placed inside `SEED_CONTAINER_TYPE`

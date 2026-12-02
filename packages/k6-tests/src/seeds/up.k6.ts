@@ -83,7 +83,10 @@ export async function setup(): Promise<void> {
 
   if (values.seed.groups.create && values.seed.users.create) {
     const targetGroup = availableGroups.filter(Boolean)[0]
-    const targetMembers = availableUsers.filter(Boolean)
+    const allUsers = availableUsers.filter(Boolean)
+    // SEED_GROUPS_MEMBERS <= 0 keeps the old behavior: all seeded users join the group
+    const maxMembers = values.seed.groups.members
+    const targetMembers = maxMembers > 0 ? allUsers.slice(0, maxMembers) : allUsers
 
     await Promise.all(
       targetMembers.map(async (principalId) => {
