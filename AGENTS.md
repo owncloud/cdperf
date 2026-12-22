@@ -32,7 +32,7 @@ This file provides context for AI coding agents (Claude Code, GitHub Copilot, Cu
 
 `main` and `next` use the same toolchain files and the same `pnpm-lock.yaml`, byte for byte. A toolchain change is made on both branches in the same way, or not at all. The alignment is tracked in OCISDEV-1902.
 
-> **Transition:** until the OCISDEV-1902 pull requests are merged, `main` still pins pnpm 7.30.5, Turbo 1, TypeScript 5.1 and Node 18, and `next` still uses vitest 2. Check `package.json` on your branch before you assume the versions below.
+> **Transition:** `main` uses the toolchain below. Until the OCISDEV-1902 pull request to `next` is merged, `next` still uses vitest 2 and Node 18. Check `package.json` on your branch before you assume the versions below.
 
 | Tool | Version | Pinned in |
 |---|---|---|

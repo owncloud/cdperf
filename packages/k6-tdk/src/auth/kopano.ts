@@ -94,7 +94,11 @@ export class Kopano implements AuthNHTTPProvider {
     })
 
     if (logonResponse.status === 200) {
-      return get(logonResponse.json(), 'hello.continue_uri', '')
+      const continueUri = get(logonResponse.json(), 'hello.continue_uri', '')
+      if (typeof continueUri !== 'string') {
+        throw new Error(`Expected 'hello.continue_uri' to be a string, but got ${typeof continueUri}`)
+      }
+      return continueUri
     }
 
     if (logonResponse.status === 204) {
