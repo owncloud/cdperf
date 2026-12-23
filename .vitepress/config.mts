@@ -1,8 +1,9 @@
 import {defineConfig} from 'vitepress';
-import * as glob from 'fast-glob';
-import * as path from 'path';
+import glob from 'fast-glob';
+import path from 'node:path';
 import {createRequire} from 'module'
-import {lowerCase} from 'lodash';
+import lodash from 'lodash';
+const {lowerCase} = lodash;
 
 // @ts-ignore
 const require = createRequire(import.meta.url)

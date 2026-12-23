@@ -35,8 +35,8 @@ vi.mock('k6/http', () => {
 
 vi.mock('k6/metrics', () => {
   return {
-    Counter: vi.fn(() => {
-      return { add: vi.fn() }
+    Counter: vi.fn(class {
+      add = vi.fn()
     })
   }
 })

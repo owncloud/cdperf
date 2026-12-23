@@ -1,4 +1,5 @@
 {
+  "name": "cdperf",
   "version": "2.0.0-rc.5",
   "private": true,
   "homepage": "https://github.com/owncloud/cdperf",
@@ -33,10 +34,9 @@
   },
   "packageManager": "pnpm@9.1.0",
   "engines": {
-    "node": ">=18"
+    "node": ">=20.19"
   },
   "volta": {
-    "node": "18.9.1"
-  },
-  "name": "cdperf"
+    "node": "22.23.5"
+  }
 }

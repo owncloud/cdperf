@@ -36,7 +36,6 @@ export function setup(): Environment {
     const [actorLogin, actorPassword] = [randomString(), randomString()]
     const createUserResponse = adminClient.user.createUser({ userLogin: actorLogin, userPassword: actorPassword })
     const [actorId] = queryJson('$.id', createUserResponse.body)
-    adminClient.user.enableUser({ userLogin: actorLogin })
 
     const actorClient = clientFor({ userLogin: actorLogin, userPassword: actorPassword })
     const getMyDrivesResponse = actorClient.me.getMyDrives({ params: { $filter: "driveType eq 'personal'" } })
