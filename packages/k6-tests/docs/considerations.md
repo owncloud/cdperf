@@ -12,7 +12,7 @@ To solve that, the idea is to model typical scenarios for EFSS cloud installatio
 
 There needs to be a standardized process to collect data that allows a valid comparison. It needs to be repeatable and clearly specified.
 
-For that, ownCloud developed a tool called cdperf. cdperf is based on [k6](https://k6.io). It automates running certain test setups for currently three different test candidates: ownCloud 10, oCIS and NextCloud.
+For that, ownCloud developed a tool called cdperf. cdperf is based on [k6](https://k6.io). It automates running certain test setups against ownCloud Infinite Scale (oCIS).
 
 ## Influential Parameters
 

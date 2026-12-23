@@ -93,7 +93,7 @@ export const deleteTestRoot = async (p: {
   resourceType: TestRootType
 }): Promise<void> => {
   const existingTestRoot = await getTestRoot({ ...p, isOwner: true })
-  if (!existingTestRoot.root && !existingTestRoot.path) {
+  if (!existingTestRoot.root) {
     return
   }
 
