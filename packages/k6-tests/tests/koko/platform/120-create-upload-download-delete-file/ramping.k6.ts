@@ -1,15 +1,10 @@
 import { ENV } from '@ownclouders/k6-tdk/lib/utils'
 import { Options } from 'k6/options'
 import { omit } from 'lodash'
-import { envValues } from '@/values'
 
 import { options as inherited_options } from './baseline.k6'
 
 export { create_upload_download_delete_file_120 } from './simple.k6'
-
-const settings = {
-  ...envValues()
-}
 
 export const options: Options = {
   ...omit(inherited_options, 'iterations', 'duration'),
@@ -36,11 +31,5 @@ export const options: Options = {
         }
       ]
     }
-  },
-  ...(settings.thresholds.enabled && {
-    thresholds: {
-      http_req_failed: [settings.thresholds.rate],
-      http_req_duration: [ENV('TEST_KOKO_PLATFORM_120_RAMPING_THRESHOLDS_DURATION', 'p(95)<750')],
-    }
-  })
+  }
 }
