@@ -39,6 +39,7 @@ export const getTestRoot = async (p: {
   if (guards.isDirectory && guards.isOwner) {
     query = `driveAlias === 'personal/${p.userLogin}'`
     params = { $filter: "driveType eq 'personal'" }
+    rv.path = p.resourceName
   }
 
   const getMyDrivesResponse = await p.client.me.getMyDrives({ params })

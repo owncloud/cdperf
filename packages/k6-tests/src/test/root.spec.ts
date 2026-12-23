@@ -1,4 +1,3 @@
-import { Platform } from '@ownclouders/k6-tdk/lib/values'
 import { expect, test } from 'vitest'
 
 import { TestRootType } from '@/values'
@@ -8,7 +7,6 @@ import { getTestRoot } from './root'
 test.each([
   {
     v: {
-      platform: Platform.ownCloudInfiniteScale,
       resourceType: TestRootType.space,
       userLogin: 'any-user',
       resourceName: 'any-resource',
@@ -18,7 +16,6 @@ test.each([
   },
   {
     v: {
-      platform: Platform.ownCloudInfiniteScale,
       resourceType: TestRootType.directory,
       userLogin: 'any-user',
       resourceName: 'any-resource',
@@ -28,55 +25,14 @@ test.each([
   },
   {
     v: {
-      platform: Platform.ownCloudInfiniteScale,
       resourceType: TestRootType.directory,
       userLogin: 'any-user',
       resourceName: 'any-resource',
       isOwner: true
     },
     expected: { root: 'personal-id', path: 'any-resource' }
-  },
-  {
-    v: {
-      platform: Platform.ownCloudServer,
-      resourceType: TestRootType.directory,
-      userLogin: 'any-user',
-      resourceName: 'any-resource',
-      isOwner: true
-    },
-    expected: { root: 'any-user', path: 'any-resource' }
-  },
-  {
-    v: {
-      platform: Platform.ownCloudServer,
-      resourceType: TestRootType.space,
-      userLogin: 'any-user',
-      resourceName: 'any-resource',
-      isOwner: true
-    },
-    expected: { root: 'any-user', path: 'any-resource' }
-  },
-  {
-    v: {
-      platform: Platform.ownCloudServer,
-      resourceType: TestRootType.space,
-      userLogin: 'any-user',
-      resourceName: 'any-resource',
-      isOwner: false
-    },
-    expected: { root: 'any-user', path: 'any-resource' }
-  },
-  {
-    v: {
-      platform: Platform.ownCloudServer,
-      resourceType: TestRootType.directory,
-      userLogin: 'any-user',
-      resourceName: 'any-resource',
-      isOwner: false
-    },
-    expected: { root: 'any-user', path: 'any-resource' }
   }
-])('getTestRoot($v)', async ({ v: { platform, resourceType, isOwner, resourceName, userLogin }, expected }) => {
+])('getTestRoot($v)', async ({ v: { resourceType, isOwner, resourceName, userLogin }, expected }) => {
   const client = {
     me: {
       getMyDrives: () => {
@@ -104,7 +60,6 @@ test.each([
 
   const rp = await getTestRoot({
     client,
-    platform,
     resourceType,
     isOwner,
     userLogin,
