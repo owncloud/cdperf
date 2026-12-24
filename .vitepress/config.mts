@@ -97,7 +97,7 @@ const vitePressConfig = defineConfig({
         items: [
           {
             text: 'Contributing',
-            link: 'https://github.com/owncloud/cdperf/blob/main/.github/contributing.md'
+            link: 'https://github.com/owncloud/cdperf/blob/main/CONTRIBUTING.md'
           }
         ]
       }

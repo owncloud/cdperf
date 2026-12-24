@@ -2,15 +2,13 @@
 
 <!-- OSPO-managed README | Generated: 2026-04-16 | v2 -->
 
-[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![ownCloud OSPO](https://img.shields.io/badge/OSPO-ownCloud-blue)](https://kiteworks.com/opensource) [![Docker Hub](https://img.shields.io/docker/pulls/owncloud)](https://hub.docker.com/r/owncloud/ocis)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![ownCloud OSPO](https://img.shields.io/badge/OSPO-ownCloud-blue)](https://kiteworks.com/opensource)
 
 cdperf (cloud performance) is a testing toolbox for measuring and benchmarking the performance of different cloud storage systems. It uses [k6](https://k6.io/) as the load testing engine and provides a test development kit (k6-tdk) along with ready-to-use test suites. The toolbox targets ownCloud Infinite Scale (oCIS).
 
 ## Part of oCIS
 
 cdperf is part of the [ownCloud Infinite Scale (oCIS)](https://github.com/owncloud/ocis) ecosystem and is used for continuous performance testing. See the [oCIS documentation](https://owncloud.dev) for more information.
-
-This component is part of the [oCIS Docker image](https://hub.docker.com/r/owncloud/ocis).
 
 ## Getting Started
 
