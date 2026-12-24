@@ -60,7 +60,14 @@ const vitePressConfig = defineConfig({
   cleanUrls: true,
   base: '/cdperf/',
   srcExclude: [
-    'README.md'
+    'README.md',
+    // Repository governance files, not documentation pages.
+    'AGENTS.md',
+    'CLAUDE.md',
+    'CODE_OF_CONDUCT.md',
+    'CONTRIBUTING.md',
+    'SECURITY.md',
+    'SUPPORT.md'
   ],
   head: [
     ['meta', {name: 'theme-color', content: '#3c8772'}],
@@ -90,7 +97,7 @@ const vitePressConfig = defineConfig({
         items: [
           {
             text: 'Contributing',
-            link: 'https://github.com/owncloud/cdperf/blob/main/.github/contributing.md'
+            link: 'https://github.com/owncloud/cdperf/blob/main/CONTRIBUTING.md'
           }
         ]
       }

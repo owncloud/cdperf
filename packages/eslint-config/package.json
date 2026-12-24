@@ -9,7 +9,7 @@
     "url": "https://github.com/owncloud/cdperf",
     "directory": "packages/eslint-config"
   },
-  "license": "AGPL-3.0",
+  "license": "Apache-2.0",
   "author": "ownCloud GmbH <devops@owncloud.com>",
   "main": "index.js",
   "scripts": {
