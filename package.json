@@ -20,17 +20,17 @@
     "test": "turbo run test --no-daemon"
   },
   "devDependencies": {
-    "@algolia/client-search": "^5.0.0",
+    "@algolia/client-search": "^5.68.0",
     "@changesets/cli": "^2.27.7",
     "@ownclouders/eslint-config": "workspace:*",
     "@roarr/cli": "^5.12.4",
-    "@types/lodash": "^4.17.7",
-    "fast-glob": "^3.3.2",
-    "lodash": "^4.17.21",
+    "@types/lodash": "^4.17.28",
+    "fast-glob": "^3.3.3",
+    "lodash": "^4.18.1",
     "syncpack": "^12.4.0",
-    "turbo": "^2.0.14",
+    "turbo": "^2.11.17",
     "typescript": "^5.5.4",
-    "vitepress": "^1.3.2"
+    "vitepress": "^1.6.4"
   },
   "packageManager": "pnpm@9.1.0",
   "engines": {
