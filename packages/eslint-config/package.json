@@ -26,10 +26,10 @@
     "eslint-config-prettier": "^8.8.0",
     "eslint-config-turbo": "^1.10.3",
     "eslint-import-resolver-typescript": "^3.5.5",
-    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-json-files": "^2.2.0",
-    "eslint-plugin-no-relative-import-paths": "^1.5.2",
-    "eslint-plugin-relative-imports-when-same-folder": "^0.0.4",
+    "eslint-plugin-no-relative-import-paths": "^1.7.3",
+    "eslint-plugin-relative-imports-when-same-folder": "^0.1.1",
     "eslint-plugin-simple-import-sort": "^10.0.0"
   },
   "devDependencies": {

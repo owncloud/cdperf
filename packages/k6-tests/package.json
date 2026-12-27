@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@ownclouders/k6-tdk": "workspace:*",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "zod": "^3.21.4"
   },
   "devDependencies": {
@@ -32,13 +32,13 @@
     "@ownclouders/tsconfig": "workspace:*",
     "@ownclouders/turbowatch": "workspace:*",
     "@types/k6": "^0.53.0",
-    "@types/lodash": "^4.17.7",
+    "@types/lodash": "^4.17.28",
     "@types/node": "^22.12.0",
     "concurrently": "^8.2.2",
     "del-cli": "^5.1.0",
-    "fast-glob": "^3.3.2",
+    "fast-glob": "^3.3.3",
     "tsup": "^8.2.4",
-    "turbowatch": "^2.29.4",
+    "turbowatch": "^2.30.0",
     "typescript": "^5.5.4",
     "vite": "^7.0.0",
     "vitest": "^4.1.8"

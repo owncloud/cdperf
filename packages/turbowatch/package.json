@@ -25,7 +25,7 @@
     "lint:fix": "pnpm run lint --fix"
   },
   "dependencies": {
-    "turbowatch": "^2.29.4"
+    "turbowatch": "^2.30.0"
   },
   "devDependencies": {
     "@ownclouders/eslint-config": "workspace:*",
