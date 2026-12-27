@@ -35,7 +35,7 @@
     "@types/lodash": "^4.17.7",
     "@types/node": "^22.12.0",
     "concurrently": "^8.2.2",
-    "del-cli": "^5.1.0",
+    "del-cli": "^8.0.1",
     "fast-glob": "^3.3.2",
     "tsup": "^8.2.4",
     "turbowatch": "^2.29.4",
