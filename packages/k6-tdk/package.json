@@ -83,7 +83,7 @@
     "concurrently": "^8.2.2",
     "del-cli": "^5.1.0",
     "eslint": "^8.43.0",
-    "tsup": "^8.2.4",
+    "tsup": "^9.0.0",
     "turbowatch": "^2.29.4",
     "typescript": "^5.5.4",
     "vite": "^7.0.0",

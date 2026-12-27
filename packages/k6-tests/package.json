@@ -37,7 +37,7 @@
     "concurrently": "^8.2.2",
     "del-cli": "^5.1.0",
     "fast-glob": "^3.3.2",
-    "tsup": "^8.2.4",
+    "tsup": "^9.0.0",
     "turbowatch": "^2.29.4",
     "typescript": "^5.5.4",
     "vite": "^7.0.0",
